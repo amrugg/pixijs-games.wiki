@@ -1,86 +1,75 @@
-one|two
+Reference|Text
 -|-
-1 Corinthians 1:31|That, according as it is written, He that glorieth, let him glory in the Lord.
-James 2:21-25|Was not Abraham our father justified by works, when he had offered Isaac his son upon the altar? Seest thou how faith wrought with his works, and by works was faith made perfect? And the scripture was fulfilled which saith, Abraham believed God, and it was imputed unto him for righteousness: and he was called the Friend of God. Ye see then how that by works a man is justified, and not by faith only. Likewise also was not Rahab the harlot justified by works, when she had received the messengers, and had sent them out another way?
-Galatians 2:16|Knowing that a man is not justified by the works of the law, but by the faith of Jesus Christ, even we have believed in Jesus Christ, that we might be justified by the faith of Christ, and not by the works of the law: for by the works of the law shall no flesh be justified.
-Genesis 15:3|And Abram said, Behold, to me thou hast given no seed: and, lo, one born in my house is mine heir.
-Galatians 3:6|Even as Abraham believed God, and it was accounted to him for righteousness.
-James 2:23|And the scripture was fulfilled which saith, Abraham believed God, and it was imputed unto him for righteousness: and he was called the Friend of God.
-Romans 11:6|And if by grace, then is it no more of works: otherwise grace is no more grace. But if it be of works, then is it no more grace: otherwise work is no more work.
-Galatians 3:8|And the scripture, foreseeing that God would justify the heathen through faith, preached before the gospel unto Abraham, saying, In thee shall all nations be blessed.
-1 Corinthians 1:30|But of him are ye in Christ Jesus, who of God is made unto us wisdom, and righteousness, and sanctification, and redemption:
-Psalm 32:1-2|Blessed is he whose transgression is forgiven, whose sin is covered. Blessed is the man unto whom the Lord imputeth not iniquity, and in whose spirit there is no guile.
-Colossians 3:11|Where there is neither Greek nor Jew, circumcision nor uncircumcision, Barbarian, Scythian, bond nor free: but Christ is all, and in all.
-Galatians 6:15|For in Christ Jesus neither circumcision availeth any thing, nor uncircumcision, but a new creature.
-Genesis 17:10|This is my covenant, which ye shall keep, between me and you and thy seed after thee; Every man child among you shall be circumcised.
-John 8:39|They answered and said unto him, Abraham is our father. Jesus saith unto them, If ye were Abraham’s children, ye would do the works of Abraham.
-Galatians 3:16, 29|Now to Abraham and his seed were the promises made. He saith not, And to seeds, as of many; but as of one, And to thy seed, which is Christ. And if ye be Christ’s, then are ye Abraham’s seed, and heirs according to the promise.
-Genesis 22:17|That in blessing I will bless thee, and in multiplying I will multiply thy seed as the stars of the heaven, and as the sand which is upon the sea shore; and thy seed shall possess the gate of his enemies;
-Galatians 3:18|For if the inheritance be of the law, it is no more of promise: but God gave it to Abraham by promise.
-Galatians 3:10|For as many as are of the works of the law are under the curse: for it is written, Cursed is every one that continueth not in all things which are written in the book of the law to do them.
-Romans 9:8|That is, They which are the children of the flesh, these are not the children of God: but the children of the promise are counted for the seed.
-Genesis 17:5|Neither shall thy name any more be called Abram, but thy name shall be Abraham; for a father of many nations have I made thee.
-Isaiah 51:2|Look unto Abraham your father, and unto Sarah that bare you: for I called him alone, and blessed him, and increased him.
-John 5:21|For as the Father raiseth up the dead, and quickeneth them; even so the Son quickeneth whom he will.
-1 Corinthians 1:28|And base things of the world, and things which are despised, hath God chosen, yea, and things which are not, to bring to nought things that are:
-Genesis 15:5|And he brought him forth abroad, and said, Look now toward heaven, and tell the stars, if thou be able to number them: and he said unto him, So shall thy seed be.
-Genesis 17:17|Then Abraham fell upon his face, and laughed, and said in his heart, Shall a child be born unto him that is an hundred years old? and shall Sarah, that is ninety years old, bear?
-Hebrews 11:11|Through faith also Sara herself received strength to conceive seed, and was delivered of a child when she was past age, because she judged him faithful who had promised.
-Genesis 18:14|Is any thing too hard for the Lord? At the time appointed I will return unto thee, according to the time of life, and Sarah shall have a son.
-1 Corinthians 10:6, 11|Now these things were our examples, to the intent we should not lust after evil things, as they also lusted. Now all these things happened unto them for ensamples: and they are written for our admonition, upon whom the ends of the world are come.
-2 Timothy 3:16|All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:
-Romans 15:4|For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
-Romans 10:9|That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.
-Ephesians 2:8-9|For by grace are ye saved through faith; and that not of yourselves: it is the gift of God: Not of works, lest any man should boast.
-Ephesians 2:14|For he is our peace, who hath made both one, and hath broken down the middle wall of partition between us;
-Ephesians 2:18|For through him we both have access by one Spirit unto the Father.
-1 Corinthians 15:1|Moreover, brethren, I declare unto you the gospel which I preached unto you, which also ye have received, and wherein ye stand;
-Matthew 5:11|Blessed are ye, when men shall revile you, and persecute you, and shall say all manner of evil against you falsely, for my sake.
-Philippians 2:17|Yea, and if I be offered upon the sacrifice and service of your faith, I joy, and rejoice with you all.
-2 Corinthians 12:9-10|And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most gladly therefore will I rather glory in my infirmities, that the power of Christ may rest upon me. Therefore I take pleasure in infirmities, in reproaches, in necessities, in persecutions, in distresses for Christ’s sake: for when I am weak, then am I strong.
-James 1:3|Knowing this, that the trying of your faith worketh patience.
-2 Corinthians 1:22|Who hath also sealed us, and given the earnest of the Spirit in our hearts.
-Galatians 2:20|I am crucified with Christ: nevertheless I live; yet not I, but Christ liveth in me: and the life which I now live in the flesh I live by the faith of the Son of God, who loved me, and gave himself for me.
-1 Thessalonians 1:10|And to wait for his Son from heaven, whom he raised from the dead, even Jesus, which delivered us from the wrath to come.
-1 Corinthians 15:21-22|For since by man came death, by man came also the resurrection of the dead. For as in Adam all die, even so in Christ shall all be made alive.
-1 John 3:4|Whosoever committeth sin transgresseth also the law: for sin is the transgression of the law.
-1 Corinthians 15:45|And so it is written, The first man Adam was made a living soul; the last Adam was made a quickening spirit.
-1 Corinthians 15:49|And as we have borne the image of the earthy, we shall also bear the image of the heavenly.
-Romans 11:32|For God hath concluded them all in unbelief, that he might have mercy upon all.
-2 Corinthians 5:21|For he hath made him to be sin for us, who knew no sin; that we might be made the righteousness of God in him.
-John 15:22|If I had not come and spoken unto them, they had not had sin: but now they have no cloke for their sin.
-Galatians 3:19, 24|Wherefore then serveth the law? It was added because of transgressions, till the seed should come to whom the promise was made; and it was ordained by angels in the hand of a mediator. Wherefore the law was our schoolmaster to bring us unto Christ, that we might be justified by faith.
-1 Timothy 1:14|And the grace of our Lord was exceeding abundant with faith and love which is in Christ Jesus.
-John 1:17|For the law was given by Moses, but grace and truth came by Jesus Christ.
-1 Peter 2:16|As free, and not using your liberty for a cloak of maliciousness, but as the servants of God.
-Galatians 5:13|For, brethren, ye have been called unto liberty; only use not liberty for an occasion to the flesh, but by love serve one another.
-Colossians 2:20|Wherefore if ye be dead with Christ from the rudiments of the world, why, as though living in the world, are ye subject to ordinances,
-Colossians 3:3|For ye are dead, and your life is hid with Christ in God.
-1 Peter 2:24|Who his own self bare our sins in his own body on the tree, that we, being dead to sins, should live unto righteousness: by whose stripes ye were healed.
-1 John 3:9|Whosoever is born of God doth not commit sin; for his seed remaineth in him: and he cannot sin, because he is born of God.
+Genesis 2:23-24|And Adam said, This is now bone of my bones, and flesh of my flesh: she shall be called Woman, because she was taken out of Man. Therefore shall a man leave his father and his mother, and shall cleave unto his wife: and they shall be one flesh.
+1 Corinthians 7:39|The wife is bound by the law as long as her husband liveth; but if her husband be dead, she is at liberty to be married to whom she will; only in the Lord.
+Matthew 19:5-6|And said, For this cause shall a man leave father and mother, and shall cleave to his wife: and they twain shall be one flesh? Wherefore they are no more twain, but one flesh. What therefore God hath joined together, let not man put asunder.
 Galatians 2:19|For I through the law am dead to the law, that I might live unto God.
-Galatians 3:27|For as many of you as have been baptized into Christ have put on Christ.
-1 Corinthians 12:13|For by one Spirit are we all baptized into one body, whether we be Jews or Gentiles, whether we be bond or free; and have been all made to drink into one Spirit.
-2 Corinthians 5:17|Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.
-Ephesians 3:10|To the intent that now unto the principalities and powers in heavenly places might be known by the church the manifold wisdom of God,
-Ephesians 4:22|That ye put off concerning the former conversation the old man, which is corrupt according to the deceitful lusts;
-1 Peter 4:1|Forasmuch then as Christ hath suffered for us in the flesh, arm yourselves likewise with the same mind: for he that hath suffered in the flesh hath ceased from sin;
-John 14:19|Yet a little while, and the world seeth me no more; but ye see me: because I live, ye shall live also.
-2 Timothy 2:11|It is a faithful saying: For if we be dead with him, we shall also live with him:
-Hebrews 10:10, 12|By the which will we are sanctified through the offering of the body of Jesus Christ once for all. But this man, after he had offered one sacrifice for sins for ever, sat down on the right hand of God;
-Hebrews 9:28|So Christ was once offered to bear the sins of many; and unto them that look for him shall he appear the second time without sin unto salvation.
-1 Peter 3:18|For Christ also hath once suffered for sins, the just for the unjust, that he might bring us to God, being put to death in the flesh, but quickened by the Spirit:
-Romans 12:1|I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.
+Ephesians 2:3|Among whom also we all had our conversation in times past in the lusts of our flesh, fulfilling the desires of the flesh and of the mind; and were by nature the children of wrath, even as others.
+Galatians 5:16|This I say then, Walk in the Spirit, and ye shall not fulfil the lust of the flesh.
 Galatians 5:18|But if ye be led of the Spirit, ye are not under the law.
-John 8:34|Jesus answered them, Verily, verily, I say unto you, Whosoever committeth sin is the servant of sin.
-2 Peter 2:19|While they promise them liberty, they themselves are the servants of corruption: for of whom a man is overcome, of the same is he brought in bondage.
-Matthew 6:24|No man can serve two masters: for either he will hate the one, and love the other; or else he will hold to the one, and despise the other. Ye cannot serve God and mammon.
-2 Timothy 2:13|If we believe not, yet he abideth faithful: he cannot deny himself.
+2 Corinthians 3:6|Who also hath made us able ministers of the new testament; not of the letter, but of the spirit: for the letter killeth, but the spirit giveth life.
+Philippians 3:3|For we are the circumcision, which worship God in the spirit, and rejoice in Christ Jesus, and have no confidence in the flesh.
+Exodus 20:17, Deuteronomy 5:21|Thou shalt not covet thy neighbour’s house, thou shalt not covet thy neighbour’s wife, nor his manservant, nor his maidservant, nor his ox, nor his ass, nor any thing that is thy neighbour’s. Neither shalt thou desire thy neighbour’s wife, neither shalt thou covet thy neighbour’s house, his field, or his manservant, or his maidservant, his ox, or his ass, or any thing that is thy neighbour’s.
+1 Corinthians 15:56|The sting of death is sin; and the strength of sin is the law.
+2 Corinthians 3:7|But if the ministration of death, written and engraven in stones, was glorious, so that the children of Israel could not stedfastly behold the face of Moses for the glory of his countenance; which glory was to be done away:
+Galatians 3:12|And the law is not of faith: but, The man that doeth them shall live in them.
+Psalm 19:7|The law of the Lord is perfect, converting the soul: the testimony of the Lord is sure, making wise the simple.
+1 Timothy 1:8|But we know that the law is good, if a man use it lawfully;
+Galatians 5:17|For the flesh lusteth against the Spirit, and the Spirit against the flesh: and these are contrary the one to the other: so that ye cannot do the things that ye would.
+Psalm 1:2|But his delight is in the law of the Lord; and in his law doth he meditate day and night.
+James 4:1|From whence come wars and fightings among you? come they not hence, even of your lusts that war in your members?
+2 Peter 2:11|Whereas angels, which are greater in power and might, bring not railing accusation against them before the Lord.
+Romans 8|There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit. For the law of the Spirit of life in Christ Jesus hath made me free from the law of sin and death. For what the law could not do, in that it was weak through the flesh, God sending his own Son in the likeness of sinful flesh, and for sin, condemned sin in the flesh: That the righteousness of the law might be fulfilled in us, who walk not after the flesh, but after the Spirit. For they that are after the flesh do mind the things of the flesh; but they that are after the Spirit the things of the Spirit. For to be carnally minded is death; but to be spiritually minded is life and peace. Because the carnal mind is enmity against God: for it is not subject to the law of God, neither indeed can be. So then they that are in the flesh cannot please God. But ye are not in the flesh, but in the Spirit, if so be that the Spirit of God dwell in you. Now if any man have not the Spirit of Christ, he is none of his. And if Christ be in you, the body is dead because of sin; but the Spirit is life because of righteousness. But if the Spirit of him that raised up Jesus from the dead dwell in you, he that raised up Christ from the dead shall also quicken your mortal bodies by his Spirit that dwelleth in you. Therefore, brethren, we are debtors, not to the flesh, to live after the flesh. For if ye live after the flesh, ye shall die: but if ye through the Spirit do mortify the deeds of the body, ye shall live. For as many as are led by the Spirit of God, they are the sons of God. For ye have not received the spirit of bondage again to fear; but ye have received the Spirit of adoption, whereby we cry, Abba, Father. The Spirit itself beareth witness with our spirit, that we are the children of God: And if children, then heirs; heirs of God, and joint-heirs with Christ; if so be that we suffer with him, that we may be also glorified together. For I reckon that the sufferings of this present time are not worthy to be compared with the glory which shall be revealed in us. For the earnest expectation of the creature waiteth for the manifestation of the sons of God. For the creature was made subject to vanity, not willingly, but by reason of him who hath subjected the same in hope, Because the creature itself also shall be delivered from the bondage of corruption into the glorious liberty of the children of God. For we know that the whole creation groaneth and travaileth in pain together until now. And not only they, but ourselves also, which have the firstfruits of the Spirit, even we ourselves groan within ourselves, waiting for the adoption, to wit, the redemption of our body. For we are saved by hope: but hope that is seen is not hope: for what a man seeth, why doth he yet hope for? But if we hope for that we see not, then do we with patience wait for it. Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered. And he that searcheth the hearts knoweth what is the mind of the Spirit, because he maketh intercession for the saints according to the will of God. And we know that all things work together for good to them that love God, to them who are the called according to his purpose. For whom he did foreknow, he also did predestinate to be conformed to the image of his Son, that he might be the firstborn among many brethren. Moreover whom he did predestinate, them he also called: and whom he called, them he also justified: and whom he justified, them he also glorified. What shall we then say to these things? If God be for us, who can be against us? He that spared not his own Son, but delivered him up for us all, how shall he not with him also freely give us all things? Who shall lay any thing to the charge of God’s elect? It is God that justifieth. Who is he that condemneth? It is Christ that died, yea rather, that is risen again, who is even at the right hand of God, who also maketh intercession for us. Who shall separate us from the love of Christ? shall tribulation, or distress, or persecution, or famine, or nakedness, or peril, or sword? As it is written, For thy sake we are killed all the day long; we are accounted as sheep for the slaughter. Nay, in all these things we are more than conquerors through him that loved us. For I am persuaded, that neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come, Nor height, nor depth, nor any other creature, shall be able to separate us from the love of God, which is in Christ Jesus our Lord.
+John 8:36|If the Son therefore shall make you free, ye shall be free indeed.
+2 Corinthians 3:6|Who also hath made us able ministers of the new testament; not of the letter, but of the spirit: for the letter killeth, but the spirit giveth life.
 Galatians 5:1|Stand fast therefore in the liberty wherewith Christ hath made us free, and be not entangled again with the yoke of bondage.
-John 8:32|And ye shall know the truth, and the truth shall make you free.
-1 Peter 4:2-4|That he no longer should live the rest of his time in the flesh to the lusts of men, but to the will of God. For the time past of our life may suffice us to have wrought the will of the Gentiles, when we walked in lasciviousness, lusts, excess of wine, revellings, banquetings, and abominable idolatries: Wherein they think it strange that ye run not with them to the same excess of riot, speaking evil of you:
+Hebrews 10:1|For the law having a shadow of good things to come, and not the very image of the things, can never with those sacrifices which they offered year by year continually make the comers thereunto perfect.
+Galatians 5:16, 25|This I say then, Walk in the Spirit, and ye shall not fulfil the lust of the flesh. If we live in the Spirit, let us also walk in the Spirit.
+James 4:4|Ye adulterers and adulteresses, know ye not that the friendship of the world is enmity with God? whosoever therefore will be a friend of the world is the enemy of God.
+Galatians 4:6|And because ye are sons, God hath sent forth the Spirit of his Son into your hearts, crying, Abba, Father.
+John 17:23, 26|I in them, and thou in me, that they may be made perfect in one; and that the world may know that thou hast sent me, and hast loved them, as thou hast loved me. And I have declared unto them thy name, and will declare it: that the love wherewith thou hast loved me may be in them, and I in them.
+2 Corinthians 13:5|Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
+2 Corinthians 4:14|Knowing that he which raised up the Lord Jesus shall raise up us also by Jesus, and shall present us with you.
 Galatians 6:8|For he that soweth to his flesh shall of the flesh reap corruption; but he that soweth to the Spirit shall of the Spirit reap life everlasting.
-Galatians 5:19-21|Now the works of the flesh are manifest, which are these; Adultery, fornication, uncleanness, lasciviousness, Idolatry, witchcraft, hatred, variance, emulations, wrath, strife, seditions, heresies, Envyings, murders, drunkenness, revellings, and such like: of the which I tell you before, as I have also told you in time past, that they which do such things shall not inherit the kingdom of God.
+Galatians 5:18|But if ye be led of the Spirit, ye are not under the law.
+Matthew 4:1, Luke 4:1|Then was Jesus led up of the Spirit into the wilderness to be tempted of the devil. And Jesus being full of the Holy Ghost returned from Jordan, and was led by the Spirit into the wilderness,
+Galatians 4:5|To redeem them that were under the law, that we might receive the adoption of sons.
+Ephesians 1:5|Having predestinated us unto the adoption of children by Jesus Christ to himself, according to the good pleasure of his will,
+Romans 9:4|Who are Israelites; to whom pertaineth the adoption, and the glory, and the covenants, and the giving of the law, and the service of God, and the promises;
+Titus 3:7|That being justified by his grace, we should be made heirs according to the hope of eternal life.
+Galatians 4:7|Wherefore thou art no more a servant, but a son; and if a son, then an heir of God through Christ.
+Ephesians 3:6|That the Gentiles should be fellowheirs, and of the same body, and partakers of his promise in Christ by the gospel:
+Galatians 3:29|And if ye be Christ’s, then are ye Abraham’s seed, and heirs according to the promise.
+2 Corinthians 4:17|For our light affliction, which is but for a moment, worketh for us a far more exceeding and eternal weight of glory;
+1 Peter 1:6|Wherein ye greatly rejoice, though now for a season, if need be, ye are in heaviness through manifold temptations:
+1 John 3:2|Beloved, now are we the sons of God, and it doth not yet appear what we shall be: but we know that, when he shall appear, we shall be like him; for we shall see him as he is.
+Psalm 39:5|Behold, thou hast made my days as an handbreadth; and mine age is as nothing before thee: verily every man at his best state is altogether vanity. Selah.
+Genesis 3:17|And unto Adam he said, Because thou hast hearkened unto the voice of thy wife, and hast eaten of the tree, of which I commanded thee, saying, Thou shalt not eat of it: cursed is the ground for thy sake; in sorrow shalt thou eat of it all the days of thy life;
+Jeremiah 12:4, 11|How long shall the land mourn, and the herbs of every field wither, for the wickedness of them that dwell therein? the beasts are consumed, and the birds; because they said, He shall not see our last end. They have made it desolate, and being desolate it mourneth unto me; the whole land is made desolate, because no man layeth it to heart.
 Galatians 5:22-23|But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, Meekness, temperance: against such there is no law.
-1 Corinthians 7:22|For he that is called in the Lord, being a servant, is the Lord’s freeman: likewise also he that is called, being free, is Christ’s servant.
-James 1:15|Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death.
+Ephesians 5:9|(For the fruit of the Spirit is in all goodness and righteousness and truth;)
+2 Corinthians 5:7|(For we walk by faith, not by sight:)
+Hebrews 11:1|Now faith is the substance of things hoped for, the evidence of things not seen.
+2 Corinthians 4:18|While we look not at the things which are seen, but at the things which are not seen: for the things which are seen are temporal; but the things which are not seen are eternal.
+1 Corinthians 13:13|And now abideth faith, hope, charity, these three; but the greatest of these is charity.
+Romans 12:12|Rejoicing in hope; patient in tribulation; continuing instant in prayer;
+2 Corinthians 12:8|For this thing I besought the Lord thrice, that it might depart from me.
+Matthew 10:20|For it is not ye that speak, but the Spirit of your Father which speaketh in you.
+Jeremiah 17:10|I the Lord search the heart, I try the reins, even to give every man according to his ways, and according to the fruit of his doings.
+1 Chronicles 28:9|And thou, Solomon my son, know thou the God of thy father, and serve him with a perfect heart and with a willing mind: for the Lord searcheth all hearts, and understandeth all the imaginations of the thoughts: if thou seek him, he will be found of thee; but if thou forsake him, he will cast thee off for ever.
+Psalm 44:21|Shall not God search this out? for he knoweth the secrets of the heart.
+Revelation 2:23|And I will kill her children with death; and all the churches shall know that I am he which searcheth the reins and hearts: and I will give unto every one of you according to your works.
+Genesis 50:20|But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive.
+Ephesians 1:11|In whom also we have obtained an inheritance, being predestinated according to the purpose of him who worketh all things after the counsel of his own will:
+Jeremiah 1:5|Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations.
+Psalm 118:6|The Lord is on my side; I will not fear: what can man do unto me?
+Psalm 56:11|In God have I put my trust: I will not be afraid what man can do unto me.
+Isaiah 50:8-9|He is near that justifieth me; who will contend with me? let us stand together: who is mine adversary? let him come near to me. Behold, the Lord God will help me; who is he that shall condemn me? lo, they all shall wax old as a garment; the moth shall eat them up.
+Hebrews 7:25|Wherefore he is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them.
+Hebrews 9:24|For Christ is not entered into the holy places made with hands, which are the figures of the true; but into heaven itself, now to appear in the presence of God for us:
+Psalm 44:22|Yea, for thy sake are we killed all the day long; we are counted as sheep for the slaughter.
+Isaiah 53:7|He was oppressed, and he was afflicted, yet he opened not his mouth: he is brought as a lamb to the slaughter, and as a sheep before her shearers is dumb, so he openeth not his mouth.
+1 Corinthians 15:54|So when this corruptible shall have put on incorruption, and this mortal shall have put on immortality, then shall be brought to pass the saying that is written, Death is swallowed up in victory.
+Isaiah 25:8|He will swallow up death in victory; and the Lord God will wipe away tears from off all faces; and the rebuke of his people shall he take away from off all the earth: for the Lord hath spoken it.
+John 10:28|And I give unto them eternal life; and they shall never perish, neither shall any man pluck them out of my hand.
+2 Timothy 1:12|For the which cause I also suffer these things: nevertheless I am not ashamed: for I know whom I have believed, and am persuaded that he is able to keep that which I have committed unto him against that day.
